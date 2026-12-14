@@ -1,10 +1,10 @@
 {
-    "version":  "2.34",
-    "patchUrl":  "https://danian90.github.io/PuntoVentaIndigo-releases/vencom_patch_2.33_to_2.34.exe",
-    "fullUrl":  "https://github.com/danian90/PuntoVentaIndigo-releases/releases/download/v2.34/Vencom.2.34.Setup.exe",
-    "checksum":  "2d0f5fc9033bf039e4f3ad130dd7c069",
-    "checksumSha256":  "9bb0d9ef1debeed59ee574e29574cd3987bd5e6f90f17814de01cca6d55fabf6",
+    "version":  "2.35",
+    "patchUrl":  "https://danian90.github.io/PuntoVentaIndigo-releases/vencom_patch_2.34_to_2.35.exe",
+    "fullUrl":  "https://github.com/danian90/PuntoVentaIndigo-releases/releases/download/v2.35/Vencom.2.35.Setup.exe",
+    "checksum":  "b3bfb4a399ec403417d7eae7cbb8af70",
+    "checksumSha256":  "010297e30e6613e68e2576e31a9dccfb2f2116482d5732d713abd99262098167",
     "requireSignature":  false,
-    "changelog":  "Corrige Mover producto, Cuenta casa, Entrada, Merma y Traslado: al editar una operación y cambiar el producto, el stock se mueve del producto anterior al nuevo y los importes del IPV del día quedan al día. Además, los traslados guardados antes de esta versión ya no se aplican dos veces al editarlos ni dejan de devolver el stock al borrarlos.",
+    "changelog":  "Corrige el error al guardar las operaciones de almacén: el sistema ya no modifica el Inicio del IPV (lo calcula la base de datos a partir del cierre del día anterior), que era lo que provocaba el aviso de error y, al reintentar, el de \"cambiado por otro usuario\". Además, las operaciones de almacén ya no pueden dejar el stock en negativo y editar directamente en la lista de Mover producto actualiza el inventario como el resto.",
     "mandatory":  false
 }
